@@ -1,4 +1,4 @@
-package com.readest.turso_plugin
+package com.aziral.books.turso_plugin
 
 import android.app.Activity
 import app.tauri.annotation.Command

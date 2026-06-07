@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.readest.turso_plugin"
+    namespace = "com.aziral.books.turso_plugin"
     compileSdk = 36
 
     defaultConfig {
